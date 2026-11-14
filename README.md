@@ -6,6 +6,9 @@
 
 这不是一个可运行的项目，是一份**方法说明书**。代码不公开，方法公开。
 
+> ⚠️ 文中的性能与成本数字均为作者**自述实测**，不是使用建议，也不是效果承诺。
+> 复现后果自负，详见 **[免责声明 → DISCLAIMER.md](DISCLAIMER.md)**。
+
 📄 **[方法全文 → METHOD.md](METHOD.md)**
 
 ![蜂鸟架构](docs/hummingbird-arch.png)
@@ -37,6 +40,8 @@
 
 ## 实测
 
+> 以下均为作者本机自述实测值，非基准、非承诺（见 [DISCLAIMER.md](DISCLAIMER.md)）。
+
 | 指标 | 数值 |
 |---|---|
 | 本地写手吞吐 | 26.8 tok/s |
@@ -56,7 +61,8 @@
 ## 目录
 
 ```
-METHOD.md                方法全文（十个部分，含失败模式表）
+METHOD.md                 方法全文（十个部分，含失败模式表）
+DISCLAIMER.md             免责声明（数字口径、无担保、责任限制）
 docs/hummingbird-arch.png 架构图
 ```
 
@@ -64,6 +70,8 @@ docs/hummingbird-arch.png 架构图
 
 文档采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh)：
 可自由参考、改编、教学使用，注明出处；不得直接商用。
+
+内容按现状提供，不附任何担保 —— 见 **[DISCLAIMER.md](DISCLAIMER.md)**。
 
 ---
 
