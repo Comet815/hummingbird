@@ -11,6 +11,10 @@
 
 📄 **[方法全文 → METHOD.md](METHOD.md)**
 
+![蜂鸟流程：云上定标准、本地干活、机器门禁、换角色验收、交付带记录](docs/hummingbird-flow.gif)
+
+*一条线看完整个流程；图中的数字是作者本机一次实测的结果，不是效果承诺。*
+
 ![蜂鸟架构](docs/hummingbird-arch.png)
 
 ---
